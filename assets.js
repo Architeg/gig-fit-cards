@@ -1,0 +1,1 @@
+window.GIG_ASSETS={};

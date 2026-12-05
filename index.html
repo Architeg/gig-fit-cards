@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://architeg.github.io/gig-fit-cards/"><meta property="og:type" content="website"><meta property="og:title" content="Gig Fit Cards · Band Tee Outfit Builder"><meta property="og:description" content="Dress for the gig. Pick a scene, swap pieces and save your concert outfit."><meta property="og:url" content="https://architeg.github.io/gig-fit-cards/"><meta name="description" content="Build a concert outfit around band tees and long sleeves. Compare band T-shirts, pick layers for your venue and weather, and save your look as a PNG."><title>Band Tee Outfit Builder for Concerts | Gig Fit Cards</title><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#controls">Skip to outfit controls</a>
+<header><div class="mast wrap"><a class="wordmark" href="./" aria-label="Gig Fit Cards home"><span class="star" aria-hidden="true">✷</span> GIG FIT<span class="brand2"> / CARDS</span></a><span class="mast-label">A CONCERT OUTFIT BUILDER</span><button id="savedBtn" class="quiet">Saved looks <span id="savedCount">0</span></button></div></header>
+<main class="wrap"><section class="intro"><div><p class="eyebrow"><span class="dot"></span> THE NIGHT-OUT EDIT</p><h1>Dress for <em>the gig.</em></h1></div><p>From a sweaty club to a field in the rain. Pick the scene, swap what you don’t wear, and save the fit.</p></section>
+<div class="workbench">
+<section class="board-shell" aria-label="Outfit preview">
+<div class="board-top"><span>THE LOOK</span><span id="lookNo">LOOK 01</span></div>
+<div class="poster" id="poster"><div class="poster-meta"><span id="posterKicker"></span><span class="poster-star" aria-hidden="true">✳</span></div><div class="art" id="art"></div>
+<div class="caption"><div><span class="micro" id="posterContext"></span><h2 id="posterTitle"></h2></div><div class="barcode" aria-hidden="true"></div></div></div>
+<div class="actions"><button id="saveBtn" class="primary">Save PNG</button><button id="shareBtn" class="quiet">Copy look link</button></div>
+</section>
+<section class="controls" id="controls" aria-label="Build your outfit">
+<div class="step"><div class="stephead"><span class="stepno">01</span><h2>Set the scene</h2></div>
+<div class="field"><label>Music</label><div class="chips" id="genres" role="group" aria-label="Music"></div></div>
+<div class="field"><label>Venue</label><div class="chips" id="venues" role="group" aria-label="Venue"></div></div>
+<div class="field"><label>Weather</label><div class="chips" id="weathers" role="group" aria-label="Weather"></div></div>
+</div>
+<div class="step pieces-step"><div class="stephead"><span class="stepno">02</span><h2>Make it yours</h2><button class="quiet shuffle" id="shuffleBtn">Shuffle</button></div><p class="why" id="reason"></p>
+<div id="pieces"></div></div>
+</section></div>
+<section class="aftershow" aria-labelledby="guide-title"><div><p class="eyebrow">THE FIT NOTES</p><h2 id="guide-title">Band tees for the next gig</h2></div><div><p>Start with a band T-shirt you’d actually wear. Try it with tartan trousers for a punk show, loose denim for shoegaze, or boots and cargos for a metal festival. The venue and weather help pick the rest of the outfit.</p><p>Swap graphic band shirts and long sleeves alongside music apparel from Architeg Wear. If you already own a T-shirt from your favorite music group, use it as the starting point and borrow the rest of the look.</p></div></section>
+</main>
+<footer class="wrap"><span>GIG FIT CARDS</span><a href="https://wear.architeg-prints.com/" target="_blank" rel="noopener">Built by Architeg Wear ↗</a></footer>
+<dialog id="picker"><div class="dialoghead"><div><p class="eyebrow">THE WARDROBE</p><h2 id="dialogTitle"></h2></div><button class="quiet" id="closePicker" aria-label="Close wardrobe">✕</button></div><div id="options"></div></dialog>
+<dialog id="savedDialog"><div class="dialoghead"><div><p class="eyebrow">YOUR COLLECTION</p><h2>Saved looks</h2></div><button class="quiet" id="closeSaved" aria-label="Close saved looks">✕</button></div><div id="savedList"></div></dialog>
+<dialog id="linkDialog"><div class="dialoghead"><div><p class="eyebrow">TAKE IT WITH YOU</p><h2>Look link</h2></div><button class="quiet" id="closeLink" aria-label="Close look link">✕</button></div><input id="linkField" aria-label="Look link" readonly></dialog>
+<div id="toast" role="status" aria-live="polite"></div><script src="assets.js"></script><script src="wardrobe.js"></script><script src="app.js"></script></body></html>
